@@ -1,0 +1,179 @@
+body{
+    background-color: #bca5eb;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+}
+.hover{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: row;
+    background-color: rgba(0, 0, 0, 0.651);
+}
+.superior{
+    color: white;
+}
+p{
+  font-size: 16px;
+  color: rgb(94, 88, 88);
+}
+.hover-underline {
+    font-size: 2rem;
+    color: white;
+    position: relative;
+    display: inline-block;
+    background-color: #7B5CB8;
+    border: 2px solid transparent;
+    transition: border 0.3s ease;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 200px;
+    justify-content: space-between;
+   text-align: center;
+  }
+  .hover-underline:hover{
+    background:#5A3E99;
+  }
+  .hover-underline::after,
+  .hover-underline::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, #7B5CB8, #C3A6FF);
+    bottom: -5px;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease-out;
+    filter: drop-shadow(5px 3px 3px rgba(0, 0, 0, 1));
+
+    
+  }
+  
+  .hover-underline::before {
+    top: -5px;
+    transform-origin: left;
+  }
+  
+  .hover-underline:hover::after,
+  .hover-underline:hover::before {
+    transform: scaleX(1);
+filter: drop-shadow(5px 3px 3px rgba(0, 0, 0, 1));
+  }
+  .logo{
+  width: 50px;
+    align-self: flex-start;
+  }
+  .img_banner{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    background: red;
+    
+   }
+
+.alerta {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+  background-color: rgb(158, 15, 15);
+    color: white;
+    font-weight: bold;
+    padding: 10px 0;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.alerta::before {
+    content: "⚠️ RESPEITE A PESSOA IDOSA • DENUNCIE MAUS-TRATOS • DISQUE 100 • ⚠️";
+    display: inline-block;
+    padding-left: 100%;
+    animation: deslizar 7s linear infinite;
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+menu{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: chocolate;
+}
+menu p,small,h1{
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+details {
+  max-width: 60ch;
+  
+	&[open] summary::after {
+		rotate: -180deg;
+	}
+  
+  summary {
+    /* Override default "display: list-item" and position the summary text as well as the custom arrow icon */
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    gap: 1rem;
+    
+    /* General styling */
+    background-color: #5c2ccc;
+    color: wheat;
+    cursor: pointer;
+    font-weight: 500;
+    margin-block-end: 0.5rem;
+    padding: 0.75rem;
+    
+    
+		/* Fallback code to hide standard marker, especially on Safari */
+		&::marker,
+		&::-webkit-details-marker {
+			display: none;
+		}
+    
+    &::after {
+      /* CSS for chevron shape from https://css-shape.com/chevron/ */
+      --shape-chevron-width: 1rem;
+      --s: calc(var(--shape-chevron-width) / 4);
+
+      /* Styling */
+      content: "";
+      aspect-ratio: 7/5;
+      background: currentColor;
+      clip-path: polygon(0 0, 0 var(--s), 50% 100%, 100% var(--s), 100% 0, 50% calc(100% - var(--s)));
+      flex-shrink: 0;
+      width: var(--shape-chevron-width);
+      
+      /* Animation */
+			rotate: 0deg;
+			transition: rotate 0.35s ease;
+    }
+  }
+}
+.resposta{
+  background-color: #c5b9df;
+  color: black;
+}
+h1{
+  font-size: 35px;
+}
+h2{
+  font: 26px;
+}
+footer{
+  background-color: rgba(7, 7, 7, 0.664);
+  color: white;
+  text-align: center  ;
+   position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.idosos{
+    margin-left: 900px;
+
+}
